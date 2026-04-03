@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+tensorflow
+scikit-learn
+pandas
+numpy
+matplotlib
+opencv-python
+mlflow
+pytest
+flake8
+pydantic
